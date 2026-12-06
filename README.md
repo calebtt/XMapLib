@@ -73,3 +73,18 @@ the project has access to the entire .NET framework for GUI work while keeping t
 <p>Also, please see the <b><a href="https://github.com/calebtt/XMapLib/blob/master/XMapLib/XMapLib.cpp">Example</a></b></p>
 
 <b><p>The DLL API exposed from XMapLibDLL is described totally in <a href="https://github.com/calebtt/XMapLib/blob/master/XMapLibDLL/apifuncs.h">apifuncs.h</a> in the DLL project.</b>
+
+## Build
+
+Windows and Visual Studio 2022 are required. Open `XMapLib.sln` and build the solution:
+
+- `XMapLib/` is the native C++ library.
+- `XMapLibDLL/` wraps it as a DLL.
+- `XMapLibSharp/` is the C# .NET GUI that uses the DLL.
+- `XMapLibTest/` holds the native unit tests (run from Visual Studio's Test Explorer).
+
+Related repositories: [PolarCode](https://github.com/calebtt/PolarCode), [xmaplib_keyboard](https://github.com/calebtt/xmaplib_keyboard).
+
+## License
+
+MIT, see [LICENSE.txt](LICENSE.txt).
